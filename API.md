@@ -27,8 +27,3 @@ In the web, an API endpoint is typically what follows after the domain. Take a l
 [_**https://www.youtube.com/watch?v=dQw4w9WgXcQ**_](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 The domain is www.youtube.com, and in this example, the API endpoint is /watch?v=dQw4w9WgXcQ.
-
-
-   [![DEEP logo](https://github.com/Duran-Enterprise/activity-basic-backend/blob/e83c4ae8e540fea22ec08693314b36b238abaa7e/public/assets/m-light-full.png "DEEP - Duran Enterprise")](https://github.com/Duran-Enterprise)
-
-in partner with [Daedalus](https://github.com/daedalus-developers)
