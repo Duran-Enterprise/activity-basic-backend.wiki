@@ -26,19 +26,4 @@ Don't miss out on this incredible journey into the world of backend development.
 
 Ready to begin? [Start Your Journey](https://github.com/Duran-Enterprise/activity-basic-backend/wiki/Setting-up-tools)
 
-<p align="center">
-
-  <picture >
-    <source
-      srcset="https://github.com/Duran-Enterprise/CompanyAssets/blob/e205f3d8dbc3e6ce932ad018f07de3c360344c04/public/assets/logo/fullsize/m-dark-full.png"
-      media="(prefers-color-scheme: dark)"
-    />
-    <source
-      srcset="https://github.com/Duran-Enterprise/CompanyAssets/blob/e205f3d8dbc3e6ce932ad018f07de3c360344c04/public/assets/logo/fullsize/m-light-full.png"
-      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-    />
-    <img src="https://github.com/Duran-Enterprise/CompanyAssets/blob/e205f3d8dbc3e6ce932ad018f07de3c360344c04/public/assets/logo/fullsize/m-light-full.png" />
-  </picture>
-  
-</p>
 
