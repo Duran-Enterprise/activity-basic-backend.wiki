@@ -1,7 +1,7 @@
 # Quick Links
 
 - [HOME](https://github.com/Duran-Enterprise/activity-basic-backend/wiki/)
-- [Setting Up tools](https://github.com/Duran-Enterprise/activity-basic-backend/wiki/Setting-up-tools)
+- [Getting Started](https://github.com/Duran-Enterprise/activity-basic-backend/wiki/Setting-up-tools)
 - [API](https://github.com/Duran-Enterprise/activity-basic-backend/wiki/API)
 
 ## [Project D.E.E.P.](https://thedeepproject.pages.dev/)
