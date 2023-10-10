@@ -3,6 +3,7 @@
 - [HOME](https://github.com/Duran-Enterprise/activity-basic-backend/wiki/)
 - [Getting Started](https://github.com/Duran-Enterprise/activity-basic-backend/wiki/Setting-up-tools)
 - [API](https://github.com/Duran-Enterprise/activity-basic-backend/wiki/API)
+- [HTTP Requests](https://github.com/Duran-Enterprise/activity-basic-backend/wiki/HTTP-Requests)
 
 ## [Project D.E.E.P.](https://thedeepproject.pages.dev/)
 
