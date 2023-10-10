@@ -24,6 +24,6 @@ Backend development is the backbone of every web application. It's where the mag
 
 Don't miss out on this incredible journey into the world of backend development. It's time to turn your coding dreams into reality. Join us now, and let's explore the backend together!
 
-Ready to begin? [Start Your Journey](https://github.com/Duran-Enterprise/activity-basic-backend/wiki/Setting-up-tools)
+Ready to begin? [Start Your Journey](https://github.com/Duran-Enterprise/activity-basic-backend/wiki/Setting-up-tools).
 
 
